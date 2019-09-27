@@ -86,6 +86,9 @@ Low cross talk between adjacent analog channels on same analog front end (AFE) i
 - Spurs:
     - < -60 dBc spurious-free dynamic range (SFDR) across operating range at maximum amplitude
 
+------------------
+HARDWARE DEVELOPER -- CREOTECH
+
 # C.3.3 DELIVERABLES
 Deliverables shall be provided to ARL according to the following schedule.  
 
