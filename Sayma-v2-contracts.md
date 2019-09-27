@@ -6,7 +6,7 @@ The following contracts govern the Sayma v2 development.
 
 Excerpts from the contracts are reproduced below for easier reference. 
 
-# Hardware Technical Requirements  
+## Hardware Technical Requirements  
 
 The hardware vendor is responsible for several Deliverables. Deliverable details can be found in the contracts above and and corresponding github Issues. 
 - Design review 	
@@ -15,7 +15,7 @@ The hardware vendor is responsible for several Deliverables. Deliverable details
 - **HT5** demonstration system 	
 - **HT6** round up 	
 
-## C.3.2.1 Definitions and Specifications
+### C.3.2.1 Definitions and Specifications
 
 Note that MicroTCA is an open standard for embedded computing specified by the PCI Industrial Computer Manufacturers Group (PICMG) and PCI is an abbreviation for Peripheral Component Interconnect. 
 
@@ -42,11 +42,11 @@ Let **TS7** be a Sayma test setup consisting of the following
 - Cards in adjacent slots
 
 
-## C.3.2.2 Digital Dual Mixer Time Difference (DDMTD)
+### C.3.2.2 Digital Dual Mixer Time Difference (DDMTD)
 
 Digital Dual Mixer Time Difference (DDMTD) is the phase detector in the White Rabbit (WR) Phase Lock Loop (PLL) architecture.
 
-## C.3.2.3 Data to Analog Converter (DAC) Startup Synchronization
+### C.3.2.3 Data to Analog Converter (DAC) Startup Synchronization
 
 Deterministic phase alignment between DACs on separate Sayma PCBs between power cycles is an important design criterion and should be considered at all stages of design. 
 
@@ -61,7 +61,7 @@ Target performance:
 - **ST1**: SAWG-SAWG phase alignment error across all power cycles: < 1/f_dac_clk
 - **ST2**: SAWG to TTL alignment error across all power cycles: < 0.5 nanosecond (ns)
 
-## C.3.2.4 DAC Synchronization Performance
+### C.3.2.4 DAC Synchronization Performance
 Phase stability between DACs on separate Sayma PCBs is an important design criterion and should be considered at all stages of the design. This assumes that DAC-FPGA synchronization.
 
 Test conditions:
@@ -73,7 +73,7 @@ Target performance:
 - **ST3**: SAWG-SAWG phase alignment variation less than +/- 0.5 degrees (deg)
 - **ST4**: SAWG-TTL alignment variation less than +/-250 picosecond (ps)
 
-## C.3.2.5 DAC Noise 
+### C.3.2.5 DAC Noise 
 
 Low cross talk between adjacent analog channels on same analog front end (AFE) is an important design criterion and should be considered at all stages of the design (particularly layout).
 
