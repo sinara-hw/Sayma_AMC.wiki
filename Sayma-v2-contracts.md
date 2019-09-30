@@ -31,7 +31,6 @@ Let **TS2** be a Sayma test setup consisting of the following
 - Single microTCA chassis configured as TS-MTCA
 - 2 Sayma AMC+RTM
 - 1 Metlino
-    - @jbqubit edit for ARL: 9/30/2019 Due to delay in shipment of Metlino, hardware vendor may use Kasli for HT3 tasks. 
 - All radio frequency (RF) channels producing 400 MHz sinusoid
 - Cards in adjacent slots
 
