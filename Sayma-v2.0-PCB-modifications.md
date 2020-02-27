@@ -1,6 +1,6 @@
 | Serial number      | Modifications                                                | Notes      |
 | ------------------ | ------------------------------------------------------------ | ---------- |
-| 1907180PW0009A0101 | Removed C511 ( #126) <br />Switched R92 to 100k <br />Switched INIT_B pullup to 4k7 <br />SB shorted hotswap | Sent to SB |
+| 1907180PW0009A0101 | Removed C511 ( #126) <br />Switched R92 to 100k <br />Switched INIT_B pullup to 4k7 <br />SB shorted hotswap | Sent to SB <br /> One DAC doesn't work |
 | 1907180PW0009A0102 | Removed C511 ( #126) <br />Switched R92 to 100k <br />Switched INIT_B pullup to 4k7 | +-200mA@12V after init |
 | 1907180PW0009A0103 | R91 → 100k | hotswap from panel kit |
 | 1907180PW0009A0104 | R91 → 100k |  |
