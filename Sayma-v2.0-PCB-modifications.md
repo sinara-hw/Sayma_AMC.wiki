@@ -10,6 +10,6 @@
 | 1907180PW0009A0108 | R91 → 100k | Doesn't turn off the crate anymore |
 | 1907180PW0009A0109 | R91 → 100k |  |
 | 1907180PW0009A0110 | R91 → 100k | hotswap from panel kit |
-| 1907180PW0009A0111 | R91 → 100k <br /> Removed IC15 <br /> Resoldered IC13 | Turns off 12V in 3rd slot in R5 crate <br /> P5V0 PGOOD sometimes low during test |
+| 1907180PW0009A0111 | R91 → 100k <br /> Removed IC15 <br /> Resoldered IC13 | Turns off 12V in 3rd slot in R5 crate <br /> ~~P5V0 PGOOD sometimes low during test~~ - fixed |
 
 103-111 cards have removed C511 ( #126), switched R92 to 100k and switched INIT_B pullup to 4k7 made by default in production.
