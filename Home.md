@@ -1,6 +1,6 @@
 Status: Sayma v2.0 is undergoing testing. Board photos are [here](https://github.com/sinara-hw/Sayma_AMC/issues/121#issuecomment-536470633). 
 
-Board-to-board variations and white wire patches are documented [here](https://github.com/sinara-hw/Sayma_AMC/wiki/Sayma-v2.0-PCB-modifications). 
+Board-to-board variations and white wire patches are documented [here](https://github.com/sinara-hw/Sayma_AMC/wiki/Sayma-v2.0-PCB-modifications). Serial numbers are documented [here](https://github.com/sinara-hw/Sayma_AMC/wiki/Sayma-v2.0-PCB-modifications). 
 
 See [here](https://github.com/sinara-hw/Sayma_AMC/wiki/Sayma-v2-contracts) for roles of collaborators. 
 
