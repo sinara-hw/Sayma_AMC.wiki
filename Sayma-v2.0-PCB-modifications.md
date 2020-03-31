@@ -1,4 +1,4 @@
-Serial numbers are 1907180PW0009AXXXX where XXXX is as below. 
+"This page documents modifications made to Sayma_AMC following release corresponding to PCB manufacturing [v2.0rc8] (https://github.com/sinara-hw/Sayma_AMC/tree/v2.0rc8)." <--- Pawel please confirm this statement. Serial numbers are 1907180PW0009AXXXX where XXXX is as below. 
 
 | S/N| 0101 | 0102 | 0103 | 0104 | 0105 | 0106 | 0107 | 0108 | 0109 | 0110 | 0111 |
 |----------|------|------|------|------|------|------|------|------|------|------|------|
