@@ -1,5 +1,3 @@
-
-
 Serial numbers are 1907180PW0009A0XXX where XXX is as below. 
 
 
@@ -16,6 +14,8 @@ Serial numbers are 1907180PW0009A0XXX where XXX is as below.
 | 109  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | TH            |
 | 110  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | TH            |
 | 111  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | SB            |
+
+## Details
 
 ### 1907180PW0009A0101
 
