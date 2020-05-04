@@ -1,38 +1,113 @@
-"This page documents modifications made to Sayma_AMC following release corresponding to PCB manufacturing [v2.0rc8] (https://github.com/sinara-hw/Sayma_AMC/tree/v2.0rc8)." <--- Pawel please confirm this statement. Serial numbers are 1907180PW0009AXXXX where XXXX is as below. 
-
-| S/N| 0101 | 0102 | 0103 | 0104 | 0105 | 0106 | 0107 | 0108 | 0109 | 0110 | 0111 |
-|----------|------|------|------|------|------|------|------|------|------|------|------|
-| M0       | yes  | yes  |      |      |      |      |      |      |      |      |      |
-| M1       | yes  | yes  |      |      |      |      |      |      |      |      |      |
-| M2       | yes  | yes  |      |      |      |      |      |      |      |      |      |
-| M3       |      | yes  | yes  | yes  | yes  | yes  | yes  | yes  | yes  | yes  | yes  |
-| M4       | yes  |      |      |      |      |      |      |      |      |      |      |
-| M5       |      |      | yes  |      | yes  |      | yes  |      |      | yes  |      |
-| M6       |      |      |      |      |      |      |      |      |      |      | yes  |
-| M7       |      |      | yes  | yes  | yes  | yes  | yes  | yes  | yes  | yes  | yes  |
-|          |      |      |      |      |      |      |      |      |      |      |      |
-| C0       | yes  |      |      |      |      |      |      |      |      |      |      |
-| C1       | yes  |      |      |      |      |      |      |      |      |      |      |
-| C2       |      | yes  |      |      |      |      |      |      |      |      |      |
-| C3       |      |      |      |      |      | yes  |      |      |      |      |      |
-| C4       |      |      |      |      |      |      |      | yes  |      |      |      |
-| C5       |      |      |      |      |      |      |      |      |      |      | yes  |
-| C6       |      |      |      |      |      |      |      |      |      |      | yes  |
 
 
-- __M0__: Removed C511 ( #126)
-- __M1__: Switched R92 to 100k
-- __M2__: Switched INIT_B pullup to 4k7
-- __M3__: R91 → 100k 
-- __M4__: SB shorted hotswap
-- __M5__: hotswap from panel kit
-- __M6__: Removed IC15, Resoldered IC13, Resoldered IC24
-- __M7__: Removed C511 ( #126), switched R92 to 100k and switched INIT_B pullup to 4k7 
+Serial numbers are 1907180PW0009A0XXX where XXX is as below. 
 
-- __C0__: Sent to SB 
-- __C1__: One DAC doesn't work
-- __C2__: P5V0_PGOOD is broken on CPU (always reads 0)~~ fixed
-- __C3__: ~~No communication with MCH in 3rd slot of R5 crate~~ (Resolved)
-- __C4__: Doesn't turn off the crate anymore
-- __C5__: ~~Turns off 12V in 3rd slot in R5 crate~~ (fixed)
-- __C6__: ~~P5V0 PGOOD sometimes low during test~~ (fixed)
+
+| S/N  | Design files                                                 | Current owner |
+| ---- | ------------------------------------------------------------ | ------------- |
+| 101  | [v2.0rc8](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0rc8) | SB            |
+| 102  | [v2.0rc8](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0rc8) | CTI           |
+| 103  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | SB            |
+| 104  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | CTI           |
+| 105  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | TH            |
+| 106  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | CTI           |
+| 107  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | SB            |
+| 108  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | CTI (@PW)     |
+| 109  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | TH            |
+| 110  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | TH            |
+| 111  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | SB            |
+
+### 1907180PW0009A0101
+
+| Date       | Comment                                                      |
+| ---------- | ------------------------------------------------------------ |
+|            | Removed C511 ( #126)<br />Switched R92 to 100k<br />Switched INIT_B pullup to 4k7<br />These changes update the board to v2.0.1 BoM. |
+| 30.09.2019 | Sent to SB                                                   |
+|            | SB shorted hotswap                                           |
+
+### 1907180PW0009A0102
+
+| Date       | Comment                                                      |
+| ---------- | ------------------------------------------------------------ |
+|            | Removed C511 ( #126)<br />Switched R92 to 100k<br />Switched INIT_B pullup to 4k7<br />These changes update board the to v2.0.1 BoM.<br />R91 → 100k |
+| 02.2020    | Broken P5V0_PGOOD input in CPU                               |
+| 10.03.2020 | Replaced CPU to fix P5V0_PGOOD                               |
+
+### 1907180PW0009A0103
+
+| Date       | Comment    |
+| ---------- | ---------- |
+|            | R91 → 100k |
+| 10.04.2020 | Sent to SB |
+
+Notes:
+
+- hotswap from panel kit
+
+### 1907180PW0009A0104
+
+| Date | Comment    |
+| ---- | ---------- |
+|      | R91 → 100k |
+
+### 1907180PW0009A0105
+
+| Date       | Comment    |
+| ---------- | ---------- |
+|            | R91 → 100k |
+| 12.02.2020 | Sent to TH |
+
+### 1907180PW0009A0106
+
+| Date | Comment    |
+| ---- | ---------- |
+|      | R91 → 100k |
+
+Notes:
+
+- Had issues with communication with MCH in 3rd slot of R5 crate (Resolved)
+
+### 1907180PW0009A0107
+
+| Date       | Comment    |
+| ---------- | ---------- |
+|            | R91 → 100k |
+| 10.02.2020 | Sent to SB |
+
+Notes:
+
+- hotswap from panel kit
+
+### 1907180PW0009A0108
+
+| Date | Comment    |
+| ---- | ---------- |
+|      | R91 → 100k |
+
+### 1907180PW0009A0109
+
+| Date       | Comment    |
+| ---------- | ---------- |
+|            | R91 → 100k |
+| 21.02.2020 | Sent to TH |
+
+### 1907180PW0009A0110
+
+| Date       | Comment    |
+| ---------- | ---------- |
+|            | R91 → 100k |
+| 21.02.2020 | Sent to TH |
+
+Notes:
+
+- hotswap from panel kit
+
+### 1907180PW0009A0111
+
+| Date       | Comment                                                      |
+| ---------- | ------------------------------------------------------------ |
+|            | Turns off 12V in 3rd slot in R5 crate                        |
+|            | R91 → 100k, fixes above problem                              |
+|            | Testing RTM hotswap:<br />**Removed IC15** <br/>Resoldered IC13 <br/>Resoldered IC24 |
+|            | P5V0 PGOOD was sometimes low during test, fixed by reflowing IC24 |
+| 10.04.2020 | Sent to SB                                                   |
