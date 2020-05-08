@@ -1,9 +1,9 @@
 Serial numbers are 1907180PW0009A0XXX where XXX is as below. 
 
 
-| S/N  | Design files                                                 | Current owner |
+| S/N  | Design files                                                 | Current location |
 | ---- | ------------------------------------------------------------ | ------------- |
-| 101  | [v2.0rc8](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0rc8) | SB            |
+| 101  | [v2.0rc8](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0rc8) | CTI            |
 | 102  | [v2.0rc8](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0rc8) | CTI           |
 | 103  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | SB            |
 | 104  | [v2.0.1](https://github.com/sinara-hw/Sayma_AMC/releases/tag/v2.0.1) | CTI           |
@@ -24,6 +24,7 @@ Serial numbers are 1907180PW0009A0XXX where XXX is as below.
 |            | Removed C511 ( #126)<br />Switched R92 to 100k<br />Switched INIT_B pullup to 4k7<br />These changes update the board to v2.0.1 BoM. |
 | 30.09.2019 | Sent to SB                                                   |
 |            | SB shorted hotswap                                           |
+| 27.04.2020 | Sent to CTI                                                  |
 
 ### 1907180PW0009A0102
 
