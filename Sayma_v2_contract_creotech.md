@@ -1,4 +1,10 @@
-The public hardware solicitation for Sayma v2 is W911QX-19-Q-0060.  Creotech in Poland was awarded this contract in 2019. A summary of the contract is below. 
+The following contracts govern the Sayma v2 development. 
+
+- [Software/gateware solicitation W911QX-19-Q-0166](https://www.fbo.gov/index.php?s=opportunity&mode=form&id=9f270a64ff963bf91530947b5449845b&tab=core&_cview=0)
+
+- [Hardware solicitation W911QX-19-Q-0060](https://www.fbo.gov/index?s=opportunity&mode=form&id=6d0280e7265cd24ebbd85e1dc1b06fdc&tab=core&_cview=0)
+
+Excerpts from the contracts are reproduced below for easier reference. 
 
 ## Hardware Technical Requirements  
 
@@ -17,7 +23,8 @@ Let **TS-MTCA** be a MicroTCA crate configured as follows:
 - 1 NAT NATIVE-R5 (or -R9)
 - 1 (or 2) NAT AC 600D
 - 1 NAT-MCH Basic Module v3.5
-- Let TS1 be a Sayma test setup consisting of the following
+
+Let **TS1** be a Sayma test setup consisting of the following
 - 1 Sayma AMC+RTM
 - Powered by advanced technology eXtended (ATX) connector from benchtop supply
 
@@ -25,14 +32,14 @@ Let **TS2** be a Sayma test setup consisting of the following
 - Single microTCA chassis configured as TS-MTCA
 - 2 Sayma AMC+RTM
 - 1 Metlino
-- All radio frequency (RF) channels producing 400 MHz sinusoid
+- All radio frequency (RF) channels producing 240 MHz sinusoid
 - Cards in adjacent slots
 
 Let **TS7** be a Sayma test setup consisting of the following
 - Single uTCA chassis configured as TS-MTCA
 - 6 Sayma AMC+RTM
 - 1 Metlino
-- All RF channels producing 400 MHz sinusoid
+- All RF channels producing 240 MHz sinusoid
 - Cards in adjacent slots
 
 
@@ -45,7 +52,8 @@ Digital Dual Mixer Time Difference (DDMTD) is the phase detector in the White Ra
 Deterministic phase alignment between DACs on separate Sayma PCBs between power cycles is an important design criterion and should be considered at all stages of design. 
 
 Test conditions:
-- Smart agile waveform generator (SAWG) output on all channels on two (2) Sayma boards, 400 MHz continuous RF
+- Smart agile waveform generator (SAWG) output on all channels on two (2) Sayma boards, 
+240 MHz continuous RF
 - Sayma-local transistor-transistor logic (TTL) output at 62.5 MHz
 - Use existing ARTIQ real-time input-output (RTIO) infrastructure and TTL PHY
 - Laboratory temperature stability +/- 0.5 Celsius (C) 
@@ -59,7 +67,7 @@ Target performance:
 Phase stability between DACs on separate Sayma PCBs is an important design criterion and should be considered at all stages of the design. This assumes that DAC-FPGA synchronization.
 
 Test conditions:
-- SAWG output on all channels on two (2) Sayma boards, 400 MHz continuous RF
+- SAWG output on all channels on two (2) Sayma boards, 240 MHz continuous RF
 - Assume laboratory temperature stability +/- 0.5 C
 - Duration: 24 hours
 
@@ -71,12 +79,12 @@ Target performance:
 
 Low cross talk between adjacent analog channels on same analog front end (AFE) is an important design criterion and should be considered at all stages of the design (particularly layout).
 
-- Cross talk goal: at 400 MHz < -80 dBc.
-- Phase noise at 400 MHz (3 dBc margin on AD9154 specification):
-    - 10 Hz offset, < -94 dBc
-    - 100 Hz offset, < -103 dBc
-    - 1000 Hz offset, < -120 dBc  
-    - 10,000 Hz offset, < -126 dBc
+- Cross talk goal: at 240 MHz < -80 dBc.
+- Phase noise at 240 MHz (3 dBc margin on AD9154 400 MHz specification reduced by 20*np.log10(240/400) ):
+    - 10 Hz offset, < -98 dBc
+    - 100 Hz offset, < -107 dBc
+    - 1000 Hz offset, < -124 dBc  
+    - 10,000 Hz offset, < -130 dBc
 - Spurs:
     - < -60 dBc spurious-free dynamic range (SFDR) across operating range at maximum amplitude
 
@@ -88,12 +96,12 @@ Deliverables shall be provided to ARL according to the following schedule.
 
 
 |DELIVERABLE	                                | SECTION	|DELIVERY DATE|
-|-----------------------------------------------|---------------|-------------| 
-|Design review 	                                | C.3.3.1	| 08/01/2019  |
-|HT3 manufacturing, baseline testing	        | C.3.3.2	| 09/1/2019   |
-|HT4 Documentation and Module Management Control (MMC)|C.3.3.3	| 10/15/2019  |
-|HT5 demonstration system 	                | C.3.3.4	| 10/15/2019  |
-|HT6 round up 	                                | C.3.3.5       | 05/1/2020   |
+|-----------------------------------------------|---------------|-------------|
+|Design review 	                                | C.3.3.1	| 10/15/2019  |
+|HT3 manufacturing, baseline testing	        | C.3.3.2	| 11/15/2019   |
+|HT4 Documentation and Module Management Control (MMC)|C.3.3.3	| 12/15/2019  |
+|HT5 demonstration system 	                | C.3.3.4	| 1/15/2021  |
+|HT6 round up 	                                | C.3.3.5       | 03/15/2021   |
 
 If software dependencies are not met by the Delivery Date the Contractor may proceed to ship the HT5 demonstration system (C.3.3.5) without successful completion of the dependent tests ST1, ST2, ST3 and ST4.
 
@@ -121,33 +129,37 @@ Expectations for testing of all stuffed PCBs:
 - Thermal test in TS7
     - goal: maximum temperature of measured integrated circuits (IC) < 65 C
     - Monitor temperature of a subset of ICs using Module Management Controller (MMC) Intelligent Platform Management Interface (IPMI).
-    - crate power-on with all boards and with arbitrary RTM unplugged in TS7
+- crate power-on with all boards and with arbitrary RTM unplugged in TS7
 - Hot swap arbitrary AMC and RTM boards in TS7
 - Power-on with or without RTM unplugged in TS1
-- Signal integrity testing using any suitable FPGA intellectual property (IP) (eg Xilinx) for all ICs. Tested individually.
-- Design and implement test to simulate heavy loading of a system configured as TS2. The test is expected to simultaneously exercise the following subsystems
-    - Inter-Integrated Circuit (I2C), serial peripheral interface (SPI), address all ICs round robin at full speed
+- IC testing using any suitable FPGA intellectual property (IP) (eg Xilinx) for all ICs. Tested individually.
+- Design and implement test to simulate heavy loading of a system configured as TS1. 
+The test is expected to simultaneously exercise the following subsystems
+    - Inter-Integrated Circuit (I2C), serial peripheral interface (SPI), address all ICs from FPGA round robin at full speed, reading chip ID or write then read if it doesn't have an ID register
     - 2 TestMod PCBs installed dissipating representative power
     - AD built-in DAC JESD pseudo-random binary sequence (PRB)S test at ten (10) gigabits per second (Gb/s) lane for both DACs
-    - SDRAM PRBS write-then-read 
-    - AMC backplane ethernet PRBS at 1 GSPS
+    - SDRAM PRBS tests at >= 64 Gb/s
+        - use tests that are included in MIG, i.a. hammer 0 and 1, PRBS
+    - AMC backplane Ethernet PRBS at >= 1 Gb/s
     - Small Form-factor Pluggable (SFP) loop-back PRBS at 6 Gb/s
-    - AMC backplane PRBS at 6 Gb/s
+    - AMC backplane transceivers PRBS at 6 Gb/s
     - FPGA Mezzanine Card (FMC) loop-back
     - Realistic FPGA fabric load and clock activity
 - MMC configuration including power supply sequencing and IPMI
 - Contractor shall test MMC firmware on TS7 system prior to distribution.
 
 Publish MCH configuration file used for these tests with TS-MTCA and NATIVE-R5.
-Ship hardware to ARL or designated partner labs. The Contractor retains the following PCBs for testing and as backups in case of system integrator hardware failure: 2 Sayma AMC, 2 Sayma RTM, 4 BaseMod, 1 Metlino. 
+Ship hardware to ARL or designated partner labs. The Contractor retains the following PCBs for testing and as backups 
+in case of system integrator hardware failure: 2 Sayma AMC, 2 Sayma RTM, 4 BaseMod, 1 Metlino. 
 
 If errors arise after shipping of hardware, Contractor shall debug and test on TS2.
+
 Delivery is complete when the TPOC confirms receipt of hardware.
 
 ## C.3.3.4 HT4 documentation and MMC
 - Develop and document fixes for hardware bugs.
 - Each board should have a serial number and a wiki page to document test results and rework. 
-- MMC and Exar configuration
+- MMC configuration
     - Publish source on github within sinara-hw domain.
     - Explicit instructions for building and flashing.
     - Follow ARTIQ release structure: tag official releases, change log.
@@ -161,22 +173,23 @@ HT4 delivery is complete when documentation and source is committed to github an
 
 ## C.3.3.5 HT5 demonstration system 
 
-Build a demonstration system that is fully assembled and tested. The system shall consist of the following components.
+Build a demonstration system that is fully assembled and tested. Collect code and test results from other Developers for ST1 to ST4. The system shall consist of the following components.
 
 - TS-MTCA
 - 1 Metlino serving as ARTIQ Master
 - 2 Sayma v2 (AMC + RTM)
 - 4 BaseMod v2
 - Test jigs, clock hardware, documentation and ARTIQ Python code needed to demonstrate the following:
-- ST1, ST2, ST3 and ST4
+  - ST1, ST2, ST3 and ST4
 - Use SAWG >= 2.0
 - Ship demonstration system to ARL.
 - ARL will return clock hardware to the Contractor one (1) month after delivery. All other parts will remain property of ARL.
 
-HT5 delivery is complete when ARL confirms receipt of the demonstration system and TPOC successfully runs test code. ARL has 7 business days to conduct tests.
+HT5 delivery is complete when ARL confirms receipt of the demonstration system and TPOC successfully runs test code. 
+ARL has 1 (one) month to conduct tests.
 
 ## C.3.3.6 HT6 Round Up 
 
 Update schematics and layout to remedy bugs.
 
-Publish to github.com factory acceptance tests including test code, expected results and failure criteria.
+Publish to github list of factory acceptance tests including expected results and failure criteria.
